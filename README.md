@@ -6,6 +6,7 @@
 ![Transformers](https://img.shields.io/badge/HuggingFace-Transformers-yellow?logo=huggingface)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
+[![CI](https://github.com/halukcansarioz/Financial-Sentiment-Analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/halukcansarioz/Financial-Sentiment-Analysis/actions/workflows/ci.yml)
 
 ---
 
