@@ -20,3 +20,6 @@ jobs:
 
       - name: Syntax check app.py
         run: python -m py_compile app.py
+
+      - name: Validate Jupyter notebooks
+        run: python -c "import glob, json; nbs = glob.glob('**/*.ipynb', recursive=True); assert nbs, 'No .ipynb found'; [json.load(open(f, encoding='utf-8')) for f in nbs]; print('Validated:', nbs)"
