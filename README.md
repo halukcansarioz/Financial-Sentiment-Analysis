@@ -12,6 +12,10 @@
 
 This project focuses on **Financial Sentiment Analysis** using Machine Learning and Transformer-based NLP models. The goal is to classify financial texts into **Positive**, **Neutral**, and **Negative** sentiment categories.
 
+![Financial Sentiment Analysis Preview](Financial-Sentiment-Analysis.png)
+
+🚀 **Live Demo:** [haluk-financial-sentiment.streamlit.app](https://haluk-financial-sentiment.streamlit.app/)
+
 ---
 
 # 📑 Table of Contents
@@ -51,6 +55,8 @@ This project combines multiple financial sentiment datasets and evaluates both t
 - Explainable AI analysis
 
 ## Pipeline Architecture
+
+Financial text preprocessing -> FinBERT / ML classification -> Explainability (XAI / LIME) -> Streamlit demo interface.
 
 ```mermaid
 flowchart LR
@@ -136,11 +142,7 @@ Run the notebook in Google Colab:
 Finansal_Metinlerde_Duygu_Analizi.ipynb
 ```
 
-Or locally:
 
-```python
-python train.py
-```
 
 ---
 
@@ -174,17 +176,16 @@ streamlit run app.py
 ```text
 Financial-Sentiment-Analysis/
 │
+├── .github/workflows/
+├── .gitignore
+├── CHANGELOG.md
+├── Financial-Sentiment-Analysis.png
 ├── Finansal_Metinlerde_Duygu_Analizi.ipynb
-├── datasets/
-│
-├── outputs/
-│   ├── figures/
-│   ├── metrics/
-│   ├── reports/
-│   └── models/
-│
-├── requirements.txt
-└── README.md
+├── LICENSE
+├── README.md
+├── app.py
+├── requirements-demo.txt
+└── requirements.txt
 ```
 
 ---
