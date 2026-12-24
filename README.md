@@ -227,15 +227,14 @@ Contributions, bug reports and feature requests are welcome.
 
 ---
 
-# 📬 Contact
+## Author & Contact
 
-### Haluk Can Sarıöz
-
-📧 halukcansarioz19@gmail.com
-
-🔗 GitHub: https://github.com/halukcansarioz
-
-🔗 LinkedIn: https://www.linkedin.com/in/haluk-can-sarıöz-368954184
+- **Haluk Can Sarıöz** — System & Test Engineer @ TÜBİTAK BİLGEM
+- **Portfolio:** [halukcansarioz.github.io](https://halukcansarioz.github.io/)
+- **LinkedIn:** [halukcan-sarıöz](https://www.linkedin.com/in/halukcan-sar%C4%B1%C3%B6z/)
+- **GitHub:** [@halukcansarioz](https://github.com/halukcansarioz)
+- **X:** [@OzHalukcan](https://x.com/OzHalukcan)
+- **Email:** [halukcansarioz19@gmail.com](mailto:halukcansarioz19@gmail.com)
 
 ---
 
